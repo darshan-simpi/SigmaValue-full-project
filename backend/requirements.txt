@@ -1,0 +1,7 @@
+django>=4.2
+djangorestframework
+pandas
+openpyxl
+django-cors-headers
+python-dotenv
+openai
